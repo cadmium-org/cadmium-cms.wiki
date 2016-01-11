@@ -1,0 +1,1 @@
+Welcome to Cadmium CMS wiki!
