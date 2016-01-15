@@ -16,7 +16,7 @@
 
 ### Installing in a subdirectory
 
-This guide describes installing in a subdirectory named ***/custom/dir***.
+This guide describes installing in a directory named */custom/dir*.
 
  1. Download the [latest version](https://github.com/cadmium-org/cadmium-cms/releases) of Cadmium CMS and unzip it.
  2. Open main *.htaccess* file and edit two lines of the file:
