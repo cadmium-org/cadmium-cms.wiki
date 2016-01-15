@@ -1,4 +1,4 @@
-Welcome to Cadmium CMS wiki!
+Welcome to the Cadmium CMS wiki!
 
 ### Articles:
 
